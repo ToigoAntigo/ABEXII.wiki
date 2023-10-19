@@ -1,1 +1,16 @@
-Welcome to the ABEXII wiki!
+UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ -
+UNOCHAPECÓ
+ESCOLA POLITÉCNICA
+
+
+
+
+
+NutriLife
+
+
+
+
+
+
+Caibi 19/10/2023
