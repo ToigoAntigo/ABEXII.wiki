@@ -19,7 +19,7 @@ Caibi 19/10/2023
   <table>
     <tr>
       <td style="vertical-align: top;">
-        <img src="https://github.com/ToigoAntigo/ABEXII/blob/9830e77d5007d2fb9a6d8998fd935de992367480/BRASAO_UNO_AZUL.png" width="70" height="85" />
+        <img src="https://github.com/ToigoAntigo/ABEXII/BRASAO_UNO_AZUL.png" width="70" height="85" />
       </td>
       <td>
         <h2>UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ</h2>
