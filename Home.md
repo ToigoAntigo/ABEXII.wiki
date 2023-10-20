@@ -52,7 +52,7 @@ Caibi 19/10/2023
 <tbody style="width: 25%; border: 2px solid black;">
     <tr>
         <td>
-            <img src="https://github.com/ToigoAntigo/UnoEngenharia-I-2023/blob/main/BRASAO_UNO_AZUL.png" align="right" width="70" height="85" />
+            <img src="[https://github.com/ToigoAntigo/UnoEngenharia-I-2023/blob/main/BRASAO_UNO_AZUL.png" align="right](https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png)" width="70" height="85" />
         </td>
     </tr>
     <tr>
