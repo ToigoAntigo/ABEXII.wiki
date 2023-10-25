@@ -173,30 +173,6 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
           </th>
       </thead>
       <tbody style="width: 25%; border: 2px solid black;">
-          <tr>
-              <td style="width: 25%; border: 2px solid black;">
-                  1 - Chegar no balcão para atendimento
-              </td>
-              <td style="width: 25%; border: 2px solid black;">
-              _                             
-              </td>
-          </tr>
-          <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              2 - Solicitar lanche do cardápio e, ou bebida
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              3 - Informar valor do pedido
-            </td>
-         </tr>
-         <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              4 - Pagar o pedido
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              5 - Fornecer recibo
-            </td>
-        </tr>
         <tr>
             <td colspan="2" class="bold-title">
               Exceções:
