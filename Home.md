@@ -158,12 +158,6 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
 
 <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
-    Caso de Uso: Solicitar Lanche <br>
-    Atores: Cliente <br>
-    Propósito: Registrar um pedido de alimento e/ou bebida. <br>
-    Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o pagamento. <br>
-    Tipo: Primário, essencial. <br>
-    Referência (as funções básicas):  R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
     <br> 
     <br>
     Sequências Típicas de Eventos:
