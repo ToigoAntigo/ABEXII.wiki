@@ -150,49 +150,7 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
 
 </td>
         </tr>
-
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/usecase.png?raw=true align=middle>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              @startuml <br>
-                   !theme cloudscape-design <br>
-                   top to bottom direction <br>
-                   !define BACKGROUND_COLOR white <br>
-                   skinparam backgroundColor BACKGROUND_COLOR <br>
-                   actor Atendente as Atend <br>
-                   actor Caixa as Caixa <br>
-                   actor Cliente as Cli <br>
-                   actor Cozinheiro as Cozin <br>
-                   Atend <|-- Caixa #orange;line:orange;line.bold;text:orange <br>
-                   rectangle "SISTEMA DE COMPRA DE MATERIA PRIMA - SCMP" as Sistema #white;line:black;line.bold;text:black; { <br>
-                       usecase "Atender Cliente" as At      <br>
-                       usecase "Consultar Cardápio" as Card    <br>
-                       usecase "Solicitar Lanche" as Sol      <br>
-                       usecase "Aguardar Entrega" as Ag     <br>
-                       usecase "Enviar Pedido\n à Cozinha" as Env  <br>
-                       usecase "Preparar Lanche" as Prep       <br>
-                      usecase "Entregar Lanche" as Ent      <br>
-                   } <br>
-                   Cli  -right-  Sol                             #blue;line:blue;line.bold;text:blue <br>
-                   Cli -right- Card                              #blue;line:blue;line.bold;text:blue <br> 
-                   Cli  -right- Pag                              #blue;line:blue;line.bold;text:blue <br>
-                   Cli  -right-  Ent                             #blue;line:blue;line.bold;text:blue <br>
-                   Cli  -right- Ag                               #blue;line:blue;line.bold;text:blue <br>
-                   (At) <|-- (Ent)                               #orange;line:orange;line.bold;text:orange <br> 
-                   Atend -- At                                   #blue;line:blue;line.bold;text:blue <br>
-                   Caixa -- Pag                                  #blue;line:blue;line.bold;text:blue <br>
-                   Caixa -- Env                                  #blue;line:blue;line.bold;text:blue <br>
-                   Cozin -left- Prep                             #blue;line:blue;line.bold;text:blue <br>
-                   Cozin -left- Ent                              #blue;line:blue;line.bold;text:blue <br>
-                   Env ..> Pag                                   #red;line:red;text:red : <<include>> <br>
-                   Prep ..> Env                                  #red;line:red;text:red : <<include>> <br>
-                   Ent ..> Prep                                  #red;line:red;text:red : <<include>> <br>
-                   Card ..> Sol                                  #red;line:red;text:red : <<extend>> <br>
-              @enduml <br>
+         Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários 
           </td>
     </tr>
   </tbody>
