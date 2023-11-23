@@ -1,4 +1,4 @@
-# Título: _**&quot;NUTRILIFE- SCL&quot;**_
+**&quot;NUTRILIFE- SCL&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
 **Pedro, Gabriela, Amanda, Rodrigo, Suziane**
 
