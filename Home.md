@@ -1,4 +1,4 @@
-# Título: _**&quot;NUTRILIFE- SCL&quot;**_
+#_**&quot;NUTRILIFE- SCL&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
 **Pedro, Gabriela, Amanda, Rodrigo, Suziane**
 
@@ -92,6 +92,6 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
   </tbody>
 </table>
 
-#Casos de Uso 
+Casos de Uso 
 ![Diagrama de caso de uso (1)](https://github.com/ToigoAntigo/ABEXII/assets/148503875/a830608b-81bc-462d-9f16-1f179c677572)
 ![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/56fb833a-afa7-4b5c-8992-751481e70f70)
