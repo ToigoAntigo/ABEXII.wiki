@@ -1,34 +1,3 @@
-UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ -
-UNOCHAPECÓ
-ESCOLA POLITÉCNICA
-
-
-
-
-
-NutriLife
-
-
-
-
-
-
-Caibi 19/10/2023
-
-<div style="width: 100%; border: 2px solid black; margin: 10px; padding: 10px;">
-  <table>
-    <tr>
-      <td style="vertical-align: top;">
-        <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png" width="70" height="85" />
-      </td>
-<table border="1">
-  <tr>
-    
-  </tr>
-  <tr>
-    
-<!-- EM CONSTRUÇÃO -->
-
 # Título: _**&quot;NUTRILIFE- SCL&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
 **Pedro, Gabriela, Amanda, Rodrigo, Suziane**
