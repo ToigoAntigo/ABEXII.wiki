@@ -28,17 +28,6 @@ Caibi 19/10/2023
   <tr>
     
 <!-- EM CONSTRUÇÃO -->
-<tbody style="width: 25%; border: 2px solid black;">
-    <tr>
-        <td>
-            <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png" width="70" height="85" />
-        </td>
-    </tr>
-    <tr>
-</tbody>
-
-# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
-# ESCOLA POLITÉCNICA
 
 # Título: _**&quot;NUTRILIFE- SCL&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
