@@ -4,10 +4,6 @@ _**&quot;NUTRILIFE- SCL&quot;**_
 
 <table border="1">
   <!-- Aqui é onde usamos o atributo colspan -->
-  <tr>
-    <td colspan="2">Esta célula abrange duas colunas</td>
-  </tr>
-  
 </table>
 
 <!-- EM CONSTRUÇÃO -->
