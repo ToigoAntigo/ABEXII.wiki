@@ -72,28 +72,7 @@ O principal objetivo do aplicativo Nutrilife é ajudar as pessoas para ter uma v
                 Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários.
                 Cadastro de Usuário:
 
-O usuário inicia o processo criando um perfil no aplicativo, fornecendo informações como nome de usuário, idade, sexo, e outros detalhes relevantes.
-Inserção de Dados Antropométricos:
-
-Após o cadastro, o usuário fornece informações sobre seu peso, altura e possivelmente outros dados antropométricos relevantes para a análise nutricional.
-Análise e Processamento de Dados:
-
-O aplicativo utiliza algoritmos de análise nutricional, levando em consideração as informações fornecidas pelo usuário, possivelmente incluindo metas de saúde ou objetivos específicos (por exemplo, perda de peso, ganho muscular).
-Geração de Dieta Personalizada:
-
-Com base nas análises, o aplicativo gera uma dieta personalizada, considerando as necessidades nutricionais individuais do usuário. Isso pode incluir informações sobre quantidade de calorias, proporções de macronutrientes (proteínas, carboidratos, gorduras), e recomendações específicas de alimentos.
-Apresentação da Dieta ao Usuário:
-
-O resultado da análise é apresentado ao usuário de maneira compreensível e acessível. Isso pode incluir uma lista de refeições recomendadas, horários de alimentação e informações nutricionais detalhadas.
-Feedback e Atualizações:
-
-O aplicativo pode oferecer recursos de feedback, permitindo que os usuários informem sobre seu progresso, ajustem metas ou forneçam informações adicionais que possam impactar a dieta recomendada.
-Segurança e Privacidade:
-
-É crucial garantir a segurança e a privacidade dos dados do usuário, especialmente ao lidar com informações pessoais de saúde.
-Atualizações e Aprimoramentos:
-
-O aplicativo pode ser projetado para receber atualizações periódicas com base nas mudanças nas necessidades nutricionais do usuário ao longo do tempo.
+vazio por enquanto
             </td>
         </tr>
     </tbody>
