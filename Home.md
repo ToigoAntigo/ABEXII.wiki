@@ -51,7 +51,7 @@ _**&quot;NUTRILIFE- SCL&quot;**_
                 Clientes:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para ter uma vida saudável
+O principal objetivo do aplicativo Nutrilife é ajudar as pessoas para ter uma vida mais saudável 
 </td>
         </tr>
         <tr>
