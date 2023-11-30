@@ -67,12 +67,11 @@ O principal objetivo do aplicativo Nutrilife é ajudar as pessoas para ter uma v
         <th colspan="2" style="border: 2px solid black;">Diagrama de Casos de Uso</th>
     </thead>
     <tbody>
-![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/b71df29e-3063-4d0e-b3f3-e4fff85268c4)
-
         <tr>
             <td colspan="2" class="bold-title">
                 Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários.
-                Cadastro de Usuário:
+                
+![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/9c3a26bd-d1ab-4925-b451-74b0c02f70ce)
 
 vazio por enquanto
             </td>
