@@ -39,7 +39,7 @@ _**&quot;NUTRILIFE- SCL&quot;**_
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
-          Sim
+          .
         </th>
         <th style="width: 25%; border: 2px solid black;">
             Descrição
