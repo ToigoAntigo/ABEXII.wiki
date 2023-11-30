@@ -15,10 +15,7 @@ _**&quot;NUTRILIFE- SCL&quot;**_
   <tr>
     <td colspan="2">Esta célula abrange duas colunas</td>
   </tr>
-  <tr>
-    <td>Coluna 1, Linha 4</td>
-    <td>Coluna 2, Linha 4</td>
-  </tr>
+  
 </table>
 
 <!-- EM CONSTRUÇÃO -->
