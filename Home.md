@@ -56,7 +56,7 @@ O principal objetivo do aplicativo Nutrilife é ajudar as pessoas para ter uma v
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Usuarios            </td>
+                .            </td>
             <td style="width: 25%; border: 2px solid black;">
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
