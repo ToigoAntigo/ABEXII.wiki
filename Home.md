@@ -77,21 +77,22 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
-            Diagrama de Casos de Uso
-        </th>
+            <table style="border-collapse: collapse; width: 100%; color: #000080;">
+    <thead>
+        <th colspan="2" style="border: 2px solid black;">Diagrama de Casos de Uso</th>
     </thead>
-    <tbody style="width: 25%; border: 2px solid black;">
+    <tbody>
         <tr>
             <td colspan="2" class="bold-title">
-
-</td>
+                Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários
+            </td>
         </tr>
-         Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários 
-          </td>
-    </tr>
-  </tbody>
+    </tbody>
 </table>
 
-Casos de Uso 
-![Diagrama de caso de uso (1)](https://github.com/ToigoAntigo/ABEXII/assets/148503875/a830608b-81bc-462d-9f16-1f179c677572)
-![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/56fb833a-afa7-4b5c-8992-751481e70f70)
+<!-- Imagens -->
+<div style="margin-top: 20px;"> <!-- Adicione um espaço entre a tabela e as imagens -->
+    <p>Casos de Uso</p>
+    <img src="https://github.com/ToigoAntigo/ABEXII/assets/148503875/a830608b-81bc-462d-9f16-1f179c677572" alt="Diagrama de caso de uso (1)">
+    <img src="https://github.com/ToigoAntigo/ABEXII/assets/148503875/56fb833a-afa7-4b5c-8992-751481e70f70" alt="Diagrama de caso de uso">
+</div>
