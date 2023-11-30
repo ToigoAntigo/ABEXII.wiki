@@ -94,6 +94,10 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
 <div style="margin-top: 20px;"> <!-- Adicione um espaço entre a tabela e as imagens -->
     <p>Casos de Uso</p>
     
-    ![Diagrama de caso de uso (1)](https://github.com/ToigoAntigo/ABEXII/assets/148503875/2c4c469b-2aa9-457a-bb17-113173b0cf03) 
-    ![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/f483dd29-2ef8-4d0a-b8c3-0de4c8d3be50)
+    
+![Diagrama de caso de uso (1)](https://github.com/ToigoAntigo/ABEXII/assets/148503875/421a0d72-a2ea-4943-acf1-f464c9d76bb6)
+
+    
+![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/05cba203-8ed5-411c-9dbc-a4fcc7213880)
+
 </div>
