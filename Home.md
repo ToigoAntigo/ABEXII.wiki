@@ -1,7 +1,3 @@
-_**&quot;NUTRILIFE- SCL&quot;**_
-## Equipe (engenheiro e desenvolvedores):
-**Pedro, Gabriela, Amanda, Rodrigo, Suziane**
-
 <table border="1">
   <!-- Aqui é onde usamos o atributo colspan -->
 </table>
