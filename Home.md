@@ -1,13 +1,8 @@
-<table border="1">
-  <!-- Aqui é onde usamos o atributo colspan -->
-</table>
-
-<!-- EM CONSTRUÇÃO -->
-<table style="width: 25%; border: 2px solid black;">
+<<table style="width: 25%; border: 2px solid black;">
     <tbody>
         <tr>
-            <td>
-               <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png" width="300" weigh: "85" />
+            <td style="text-align: right;">
+                <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png" width="300" height="85" />
             </td>
         </tr>
     </tbody>
