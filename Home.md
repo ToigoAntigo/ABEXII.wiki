@@ -70,9 +70,6 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
 </td>
         </tr>
         <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Usuarios            </td>
-            <td style="width: 25%; border: 2px solid black;">
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
