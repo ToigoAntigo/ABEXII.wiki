@@ -22,7 +22,7 @@ _**&quot;NUTRILIFE- SCL&quot;**_
 
 # Título: _**&quot;NUTRILIFE- SCL&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
-**Pedro, Gabriela, Amanda, Rodrigo, Suziane**
+**Pedro Gabriel Toigo Souza, Gabriela Cristina Becker, Amanda Henz, Pedro, Suziane**
 
 
 ### Chapecó, 09 de outubro de 2023.
