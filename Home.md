@@ -68,7 +68,6 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
          Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários 
           </td>
     </tr>
-  </tbody>
 </table>
 
 ᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼Casos de Uso 
