@@ -11,7 +11,7 @@ _**&quot;NUTRILIFE- SCL&quot;**_
     <tbody>
         <tr>
             <td>
-               <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png" width="70" height="85" />
+![](![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/19dae4f8-2d74-4c7b-918c-0ddd4a896435) | width=100)
             </td>
         </tr>
     </tbody>
