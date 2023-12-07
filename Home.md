@@ -1,3 +1,14 @@
+<tbody style="width: 25%; border: 2px solid black;">
+    <tr>
+        <td>
+            <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png"  align="right" width="70" height="85" />
+        </td>
+    </tr>
+    <tr>
+        <!-- Seu conteúdo adicional para a segunda linha -->
+    </tr>
+</tbody>
+
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 # ESCOLA POLITÉCNICA
 
