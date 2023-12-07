@@ -1,31 +1,12 @@
-_**&quot;NUTRILIFE- SCL&quot;**_
-## Equipe (engenheiro e desenvolvedores):
-**Pedro, Gabriela, Amanda, Rodrigo, Suziane**
-
-<table border="1">
-  <!-- Aqui é onde usamos o atributo colspan -->
-</table>
-
-<!-- EM CONSTRUÇÃO -->
-<table style="width: 25%; border: 2px solid black;">
-    <tbody>
-        <tr>
-            <td>
-               <img src="https://github.com/ToigoAntigo/ABEXII/blob/3e17b2ca143f9b07fe5c5d5fbf42a0c98bba0969/BRASAO_UNO_AZUL.png" width="70" height="85" />
-            </td>
-        </tr>
-    </tbody>
-</table>
-
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 # ESCOLA POLITÉCNICA
 
-# Título: _**&quot;NUTRILIFE- SCL&quot;**_
+# Título: _**&quot;NUTRILIFE - APLICATIVO DE BEM-ESTAR E NUTRIÇÃO&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
-**Pedro, Gabriela, Amanda, Rodrigo, Suziane**
+**Amanda Henz, Gabriela Cristina Becker, Pedro Gabriel Toigo Souza, Pedro Siade e Suziane Marques**
 
 
-### Chapecó, 09 de outubro de 2023.
+### Chapecó, 07 de dezembro de 2023.
 ***
 
 # 1. Introdução
@@ -55,15 +36,9 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
 </td>
         </tr>
         <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Usuarios            </td>
-            <td style="width: 25%; border: 2px solid black;">
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
-        <th style="width: 25%; border: 2px solid black;">
-            Diagrama de Casos de Uso
-        </th>
     </thead>
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
@@ -74,9 +49,8 @@ Os principais objetivo da NutriLife é ajudar as pessoas mais desesperadas para 
          Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários 
           </td>
     </tr>
-  </tbody>
 </table>
 
-Casos de Uso 
+᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼Casos de Uso 
 ![Diagrama de caso de uso (1)](https://github.com/ToigoAntigo/ABEXII/assets/148503875/a830608b-81bc-462d-9f16-1f179c677572)
 ![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/56fb833a-afa7-4b5c-8992-751481e70f70)
