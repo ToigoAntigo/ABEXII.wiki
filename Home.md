@@ -72,6 +72,8 @@ O principal objetivo do aplicativo Nutrilife é ajudar as pessoas para ter uma v
                 Como dito antes, NutriLife tem o principal objetivo de ajudar os usuários, estudando o corpo de cada um dos usuários.
                 
 ![Diagrama de caso de uso](https://github.com/ToigoAntigo/ABEXII/assets/148503875/9c3a26bd-d1ab-4925-b451-74b0c02f70ce)
+width="70"
+height="85"
 
 vazio por enquanto
             </td>
