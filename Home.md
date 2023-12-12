@@ -12,7 +12,7 @@
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 # ESCOLA POLITÉCNICA
 
-# Título: _**&quot;NUTRILIFE - APLICATIVO DE BEM-ESTAR E NUTRIÇÃO&quot;**_
+# Título: _**&quot;NUTRILIFE: APLICATIVO DE BEM-ESTAR E NUTRIÇÃO - NLABEN&quot;**_
 ## Equipe (engenheiro e desenvolvedores):
 **Amanda Henz, Gabriela Cristina Becker, Pedro Gabriel Toigo Souza, Pedro Siade e Suziane Marques**
 
@@ -24,7 +24,7 @@
 O Nutrilife é um software que prioriza o bem-estar e a saúde individual, oferecendo dietas personalizadas para cada usuário. Ao solicitar informações sobre preferências alimentares, restrições, medidas corporais e outros dados relevantes, o aplicativo constrói uma alimentação equilibrada e adaptada ao gosto de cada pessoa. Essa abordagem permite criar uma dieta saudável que não só atende às necessidades nutricionais, mas também agrada ao paladar, tornando a jornada alimentar mais leve e prazerosa, sem abrir mão dos alimentos que cada usuário aprecia.
 
 Além disso, o usuário tem controle total sobre sua jornada nutricional: pode acompanhar sua dieta e metas, registrar as calorias consumidas, ajustar a dieta de acordo com suas preferências e até mesmo reiniciá-la, permitindo uma flexibilidade e adaptação contínuas às suas necessidades e objetivos pessoais.
-## 1.1.2 Características gerais do "Sistema de Compra de Matéria Prima - SCMP e Sistema de Compra de Lanches - SCL":
+## 1.1.2 Características gerais do "NutriLife: Aplicativo de Bem-Estar e Nutrição - NLABEN":
 O NutriLife foi desenvolvido para oferecer uma solução completa, otimizando o gerenciamento de planos alimentares, acompanhamento nutricional e interação entre usuários e profissionais de saúde. Esta plataforma busca aprimorar a jornada do usuário, promovendo a saúde e simplificando a rotina operacional dos profissionais envolvidos.
 
 Os principais clientes deste sistema são os próprios usuários que buscam uma abordagem personalizada para suas necessidades nutricionais. A plataforma foi projetada para atender tanto aqueles que estão começando a se familiarizar com tecnologia quanto os mais proficientes, garantindo uma experiência acessível e amigável para todos os usuários.
