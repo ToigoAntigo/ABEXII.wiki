@@ -30,3 +30,13 @@ Além disso, o usuário tem controle total sobre sua jornada nutricional: pode a
 O objetivo deste projeto de software de nutrição é fornecer aos usuários uma plataforma acessível e personalizada para ajudá-los a alcançar seus objetivos de saúde, oferecendo orientação, planejamento de refeições e informações nutricionais precisas e confiáveis, tudo isso sem que precisem sair de casa.
 ## Clientes
 O Nutrilife atende a todo tipo de pessoa em busca de uma alimentação saudável. No entanto, é importante ressaltar que para casos como transtornos alimentares ou condições médicas que exijam acompanhamento específico na questão da alimentação, o suporte médico é indispensável. O aplicativo pode ser uma ferramenta complementar, mas a supervisão e orientação médica são essenciais para garantir um cuidado adequado nessas situações.
+## Objetivos
+• Facilidade de Acesso: Evitar visitas presenciais ao nutricionista, economizando tempo e deslocamentos.
+
+• Dieta Personalizada: Criar uma dieta adaptada às preferências individuais, levando em consideração o que você gosta ou não.
+
+• Alimentação Mais Leve: Promover uma dieta mais leve e saudável, alinhada com suas preferências alimentares.
+
+• Metas Personalizadas: Estabelecer metas específicas e personalizadas, de acordo com seus objetivos de saúde e bem-estar.
+
+• Recomeço e Acompanhamento em Tempo Real: Oferecer a oportunidade de recomeçar e acompanhar seu progresso em tempo real, ajudando a manter o foco na busca por uma alimentação saudável e adequada às suas necessidades.
