@@ -53,3 +53,56 @@ O Nutrilife atende a todo tipo de pessoa em busca de uma alimentação saudável
 • Acompanhamento de Progresso: Oferecer ferramentas para acompanhar o progresso em direção às metas estabelecidas, incluindo gráficos, relatórios e análises sobre mudanças no peso, medidas corporais, ingestão de nutrientes, entre outros.
 
 • Notificações e Lembretes: Enviar lembretes para garantir a adesão aos planos alimentares, incentivar a hidratação adequada, alertar sobre horários de refeições ou exercícios programados.
+
+## Atributos
+
+Personalização:
+
+• Adaptar as recomendações de nutrição conforme as necessidades individuais.
+• Personalizar lembretes, conteúdo e tom de mensagens.
+• Oferecer informações e orientações personalizadas para cada usuário.
+
+ Acessibilidade:
+
+• Garantir que o software seja fácil de usar para todas as idades e habilidades.
+• Implementar recursos de acessibilidade, como leitura de tela para usuários com deficiência visual.
+
+Segurança:
+
+• Proteger as informações pessoais e de saúde dos usuários.
+• Implementar medidas de segurança, como criptografia de dados e autenticação de dois fatores.
+
+Desempenho:
+
+• Fornecer recomendações de nutrição de forma rápida e eficiente.
+• Utilizar algoritmos eficientes e otimização de recursos.
+
+Usabilidade:
+
+• Criar uma interface de usuário intuitiva e agradável.
+• Garantir que o software seja fácil de entender e usar.
+
+Compatibilidade:
+
+• Assegurar que o software funcione bem em diferentes dispositivos e sistemas operacionais.
+• Implementar recursos para garantir essa compatibilidade.
+
+Manutenibilidade:
+
+• Facilitar a manutenção e atualização do software.
+• Utilizar práticas de codificação que permitam modificações e atualizações sem dificuldades.
+
+Portabilidade:
+
+• Garantir que o software possa ser executado em várias plataformas sem grandes modificações.
+• Implementar práticas de codificação para facilitar essa portabilidade.
+
+Rendimento:
+
+• Fornecer recomendações precisas e eficientes.
+• Utilizar algoritmos de otimização para oferecer orientações relevantes.
+
+Confiabilidade:
+
+• Assegurar que o software forneça recomendações consistentes e precisas.
+• Realizar testes rigorosos para garantir seu funcionamento em diversas condições.
