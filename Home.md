@@ -33,7 +33,7 @@ O Nutrilife atende a todo tipo de pessoa em busca de uma alimentação saudável
 ## Objetivos
 • Facilidade de Acesso: Evitar visitas presenciais ao nutricionista, economizando tempo e deslocamentos.
 
-• Dieta Personalizada: Criar uma dieta adaptada às preferências individuais, levando em consideração o que você gosta ou não.
+• Dieta Personalizada: Criar um plano alimentar adaptado às preferências individuais e necessidades específicas.
 
 • Alimentação Mais Leve: Promover uma dieta mais leve e saudável, alinhada com suas preferências alimentares.
 
