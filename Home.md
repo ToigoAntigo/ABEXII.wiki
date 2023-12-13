@@ -25,87 +25,18 @@ O Nutrilife é um software que prioriza o bem-estar e a saúde individual, ofere
 
 Além disso, o usuário tem controle total sobre sua jornada nutricional: pode acompanhar sua dieta e metas, registrar as calorias consumidas, ajustar a dieta de acordo com suas preferências e até mesmo reiniciá-la, permitindo uma flexibilidade e adaptação contínuas às suas necessidades e objetivos pessoais.
 
-## Artefatos de Requisitos para o Aplicativo NLABEN;
-### Visão Geral
-O objetivo deste projeto de software de nutrição é fornecer aos usuários uma plataforma acessível e personalizada para ajudá-los a alcançar seus objetivos de saúde, oferecendo orientação, planejamento de refeições e informações nutricionais precisas e confiáveis, tudo isso sem que precisem sair de casa.
-### Clientes
-O Nutrilife atende a todo tipo de pessoa em busca de uma alimentação saudável. No entanto, é importante ressaltar que para casos como transtornos alimentares ou condições médicas que exijam acompanhamento específico na questão da alimentação, o suporte médico é indispensável. O aplicativo pode ser uma ferramenta complementar, mas a supervisão e orientação médica são essenciais para garantir um cuidado adequado nessas situações.
-### Objetivos
-• Facilidade de Acesso: Evitar visitas presenciais ao nutricionista, economizando tempo e deslocamentos.
+## Características gerais do "Nutrilife: Aplicativo de bem-estar e Nutrição - NLABEN"
+O Nutrilife é muito mais do que um simples aplicativo de nutrição. Ele representa uma abordagem completa e personalizada para transformar sua relação com a alimentação e o bem-estar. Nosso objetivo é ser sua ferramenta essencial para uma vida mais saudável, reunindo orientação especializada, planejamento de refeições e informações nutricionais confiáveis, tudo isso à distância de um toque, sem que você precise sair de casa.
 
-• Dieta Personalizada: Criar um plano alimentar adaptado às preferências individuais e necessidades específicas.
+Em nosso universo diversificado de usuários, queremos atender a todos que desejam melhorar sua alimentação e qualidade de vida. No entanto, é crucial salientar que, em situações específicas, como transtornos alimentares ou condições médicas particulares, a orientação médica é indispensável. O Nutrilife pode ser uma ferramenta complementar, mas a supervisão médica é essencial para garantir o cuidado ideal nesses casos.
 
-• Alimentação Mais Leve: Promover uma dieta mais leve e saudável, alinhada com suas preferências alimentares.
+Estabelecemos metas amplas para o Nutrilife, visando aprimorar diferentes aspectos. Buscamos proporcionar planos alimentares adaptados às suas necessidades, facilitar a adesão a uma dieta saudável e personalizada, além de acompanhar seu progresso em tempo real. Queremos que recomeçar seja fácil e que você mantenha o foco na sua busca por uma alimentação mais equilibrada.
 
-• Metas Personalizadas: Estabelecer metas específicas e personalizadas, de acordo com seus objetivos de saúde e bem-estar.
+As funções do Nutrilife são essenciais para alcançar nossos objetivos. Desde a coleta de informações detalhadas para criar planos personalizados até o monitoramento diário da sua alimentação, nosso aplicativo oferece ferramentas para tornar sua jornada mais fácil e eficiente. Além disso, fornecemos um banco de dados nutricionais extenso e confiável para embasar suas escolhas.
 
-• Recomeço e Acompanhamento em Tempo Real: Oferecer a oportunidade de recomeçar e acompanhar seu progresso em tempo real, ajudando a manter o foco na busca por uma alimentação saudável e adequada às suas necessidades.
+Nossa abordagem não se limita apenas às funcionalidades. A personalização é chave, adaptando-se às suas necessidades individuais. Acessibilidade é fundamental, tornando o aplicativo amigável para todas as idades e habilidades. Segurança é uma prioridade, protegendo suas informações pessoais. Almejamos um desempenho ágil e eficiente, mantendo a usabilidade, confiabilidade e eficiência do aplicativo em diferentes dispositivos.
 
-### Funções
-• Avaliação de Perfil: Coleta de informações detalhadas sobre o usuário, incluindo histórico médico, preferências alimentares, restrições dietéticas, metas de saúde, estilo de vida e níveis de atividade física.
-
-• Geração de Planos Alimentares Personalizados: Com base nas informações coletadas, criar planos alimentares específicos para atender às necessidades nutricionais individuais, levando em conta metas de perda de peso, ganho muscular, entre outros objetivos.
-
-• Banco de Dados Nutricionais: Oferecer um extenso banco de dados com informações nutricionais detalhadas sobre alimentos, incluindo contagem de calorias, macronutrientes, vitaminas, minerais, alérgenos, entre outros detalhes.
-
-• Monitoramento de Alimentação: Permitir que os usuários registrem sua alimentação diária, monitorando a ingestão de nutrientes e calorias em tempo real. Alguns podem usar a câmera do celular para escanear códigos de barras de alimentos e facilitar o registro.
-
-• Acompanhamento de Progresso: Oferecer ferramentas para acompanhar o progresso em direção às metas estabelecidas, incluindo gráficos, relatórios e análises sobre mudanças no peso, medidas corporais, ingestão de nutrientes, entre outros.
-
-• Notificações e Lembretes: Enviar lembretes para garantir a adesão aos planos alimentares, incentivar a hidratação adequada, alertar sobre horários de refeições ou exercícios programados.
-
-### Atributos
-
-Personalização:
-
-• Adaptar as recomendações de nutrição conforme as necessidades individuais.<br />
-• Personalizar lembretes, conteúdo e tom de mensagens.<br />
-• Oferecer informações e orientações personalizadas para cada usuário.<br />
-
- Acessibilidade:
-
-• Garantir que o software seja fácil de usar para todas as idades e habilidades.<br />
-• Implementar recursos de acessibilidade, como leitura de tela para usuários com deficiência visual.<br />
-
-Segurança:
-
-• Proteger as informações pessoais e de saúde dos usuários.<br />
-• Implementar medidas de segurança, como criptografia de dados e autenticação de dois fatores.<br />
-
-Desempenho:
-
-• Fornecer recomendações de nutrição de forma rápida e eficiente.<br />
-• Utilizar algoritmos eficientes e otimização de recursos.<br />
-
-Usabilidade:
-
-• Criar uma interface de usuário intuitiva e agradável.<br />
-• Garantir que o software seja fácil de entender e usar.<br />
-
-Compatibilidade:
-
-• Assegurar que o software funcione bem em diferentes dispositivos e sistemas operacionais.<br />
-• Implementar recursos para garantir essa compatibilidade.<br />
-
-Manutenibilidade:
-
-• Facilitar a manutenção e atualização do software.<br />
-• Utilizar práticas de codificação que permitam modificações e atualizações sem dificuldades.<br />
-
-Portabilidade:
-
-• Garantir que o software possa ser executado em várias plataformas sem grandes modificações.<br />
-• Implementar práticas de codificação para facilitar essa portabilidade.<br />
-
-Rendimento:
-
-• Fornecer recomendações precisas e eficientes.<br />
-• Utilizar algoritmos de otimização para oferecer orientações relevantes.<br />
-
-Confiabilidade:
-
-• Assegurar que o software forneça recomendações consistentes e precisas.<br />
-• Realizar testes rigorosos para garantir seu funcionamento em diversas condições.<br />
+O Nutrilife não é apenas um aplicativo; é uma promessa de transformação na sua jornada para uma vida mais saudável. Com objetivos claros e usuários em mente, este aplicativo se compromete a ser uma solução valiosa para você e sua busca por bem-estar.
 
 ## 1.2 Plataforma de desenvolvimento(O equipamento dos desenvolvedores e ferramentas de software)
 Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto
