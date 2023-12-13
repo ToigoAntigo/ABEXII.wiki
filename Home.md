@@ -37,22 +37,67 @@ As funções do Nutrilife são essenciais para alcançar nossos objetivos. Desde
 Nossa abordagem não se limita apenas às funcionalidades. A personalização é chave, adaptando-se às suas necessidades individuais. Acessibilidade é fundamental, tornando o aplicativo amigável para todas as idades e habilidades. Segurança é uma prioridade, protegendo suas informações pessoais. Almejamos um desempenho ágil e eficiente, mantendo a usabilidade, confiabilidade e eficiência do aplicativo em diferentes dispositivos.
 
 O Nutrilife não é apenas um aplicativo; é uma promessa de transformação na sua jornada para uma vida mais saudável. Com objetivos claros e usuários em mente, este aplicativo se compromete a ser uma solução valiosa para você e sua busca por bem-estar.
-
+***
 ## 1.2 Plataforma de desenvolvimento(O equipamento dos desenvolvedores e ferramentas de software)
-Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto
-de software.
-
+???????????????
+***
 ## 1.3 Plataforma de Operação(O equipamento do cliente/usuário do sistema)
 
+A operacionalização do sistema foi concebida para ser acessada pelos usuários/clientes por meio de um dispositivo celular com conectividade à internet, permitindo a abertura e utilização do aplicativo de maneira ágil e conveniente.
+***
 ## 1.4 Definições e siglas(quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
-
+????????????
+***
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+
+Front-end Móvel: A acessibilidade por meio de navegadores móveis ou aplicativos específicos para dispositivos móveis é crucial. Os usuários desejam acessar e registrar informações sobre sua nutrição enquanto estão em movimento, o que torna essa opção bastante relevante.
+
+Modo Responsivo: Considerando que os usuários podem acessar o aplicativo de diferentes dispositivos, é vital que a interface seja responsiva para oferecer uma experiência consistente e amigável em telas de variados tamanhos.
+
+Modo Seguro: Tratando-se de dados sensíveis, como informações sobre dieta e saúde, a segurança é fundamental para garantir a confiança dos usuários. Portanto, medidas robustas de segurança são essenciais para proteger esses dados.
+
+Modo Conciso: Uma interface intuitiva e fácil de entender é valiosa em um aplicativo de nutrição, já que os usuários desejam registrar e acessar informações rapidamente sem complicações na navegação.
 ### 1.5.2 Requisitos de adaptação ao ambiente(Aspectos legais para  aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+| Número de Ordem | Requisito | Detalhes |
+|-----------------|-----------|----------|
+| 3               | Conformidade com Regulamentações de Privacidade e Saúde | Configuração responsiva dos campos de formulário para coleta de informações sensíveis relacionadas à saúde/nutrição, respeitando regulamentações de privacidade de dados. |
+| 4               | Adequação a Padrões Nutricionais e de Saúde | Configuração dos campos do formulário para coletar informações nutricionais de maneira precisa e confiável, seguindo os padrões estabelecidos. |
+| 5               | Interação com Profissionais de Saúde | Configuração de campos para comunicação segura, se houver interação com profissionais de saúde, garantindo privacidade nas comunicações. |
+| 6               | Protocolos de Comunicação Segura | Configuração de campos de formulário para transmitir dados de maneira segura, utilizando protocolos de comunicação segura. |
+| 7               | Personalização para Restrições Dietéticas e Alergias | Configuração de campos para permitir aos usuários inserir informações sobre suas restrições dietéticas e alergias, oferecendo recomendações e alertas precisos. |
+| 8               | Localização e Adaptação Cultural | Configuração de campos que considerem preferências alimentares e culturais de diferentes regiões, possibilitando uma experiência mais personalizada. |
+| 9               | Atualizações e Manutenção | Estruturação dos campos para facilitar a incorporação de atualizações regulares, seja para atender a mudanças regulatórias ou novos padrões nutricionais. |
+
 ## 1.6 Funções do produto (Funções básicas, R1.1 ...,R1.2 ... No geral, o que o sistema deve fazer?)
+| Requisito (R) | Função do Produto                      | Visibilidade  |
+|---------------|----------------------------------------|---------------|
+| R1.0          | Registro de Alimentos                  | Evidente      |
+| R1.1          | Análise Nutricional                    | Evidente      |
+| R1.2          | Definição de Metas                     | Evidente      |
+| R1.3          | Monitoramento de Progresso             | Evidente      |
+| R1.4          | Sugestões Personalizadas               | Evidente      |
+| R1.6          | Notificações e Lembretes               | Escondida     |
+| R1.9          | Banco de Dados de Alimentos            | Evidente      |
+| R1.10         | Planejamento de Refeições              | Evidente      |
+| R1.11         | Scanner de Código de Barras            | Evidente      |
+| R1.12         | Gráficos e Estatísticas                | Evidente      |
+| R1.13         | Alertas de Intolerâncias ou Alergias   | Evidente      |
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
+| Usuários        | Descrição                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Clientes        | Usuários finais que utilizam o aplicativo para gerenciar sua dieta, registrar alimentação, definir metas nutricionais específicas (perda de peso, ganho muscular, manutenção), acessar planos de refeições personalizados, receber recomendações nutricionais e monitorar seu progresso ao longo do tempo. Não requerem conhecimento especializado em nutrição, mas precisam ser alfabetizados para interagir com o aplicativo. Podem variar em conhecimento nutricional, desde indivíduos com conhecimento básico até aqueles com compreensão avançada sobre alimentação saudável.          |
+| Nutricionistas  | Profissionais de saúde especializados em nutrição, devidamente graduados e com experiência clínica. Eles utilizam o sistema para analisar dados dos clientes, oferecer orientações personalizadas, criar planos alimentares específicos e adaptados às necessidades individuais, além de acompanhar o progresso dos usuários. Têm acesso detalhado às informações nutricionais, incluindo calorias consumidas diariamente, para fornecer recomendações precisas e embasadas cientificamente. O atendimento é realizado de forma online, sendo remunerado pelos serviços prestados. |
+| Desenvolvedores | Equipe técnica responsável pelo desenvolvimento, manutenção e atualizações do aplicativo. Profissionais com conhecimento avançado em programação, engenharia de software e segurança da informação. Eles lidam com a melhoria contínua do sistema, correção de bugs, implementação de novos recursos e garantia da segurança dos dados dos usuários.                                                                                                  |
+
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
+
+• Segurança de Dados: Deve atender a altos padrões de segurança para proteger informações dos usuários, seguindo regulamentações de proteção de dados, como GDPR ou leis locais equivalentes.<br />
+• Compatibilidade com Dispositivos Móveis: Foco principal nas plataformas móveis (iOS e Android), excluindo outras plataformas para o desenvolvimento inicial do aplicativo.<br />
+• Conformidade Regulatória: O aplicativo seguirá regulamentações e leis pertinentes à saúde, privacidade e proteção de dados, em conformidade com as leis locais, como a LGPD no Brasil.<br />
+
 ## 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de bibliotecas e de sub-sistemas)
+?????????????
 # 2. Requisitos específicos
 ## 2.1 Interfaces externas
 ### 2.1.1 Visão geral(Tipos de interface,relatórios, gráficos,dashboards)
