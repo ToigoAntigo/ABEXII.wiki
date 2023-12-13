@@ -40,3 +40,16 @@ O Nutrilife atende a todo tipo de pessoa em busca de uma alimentação saudável
 • Metas Personalizadas: Estabelecer metas específicas e personalizadas, de acordo com seus objetivos de saúde e bem-estar.
 
 • Recomeço e Acompanhamento em Tempo Real: Oferecer a oportunidade de recomeçar e acompanhar seu progresso em tempo real, ajudando a manter o foco na busca por uma alimentação saudável e adequada às suas necessidades.
+
+## Funções
+• Avaliação de Perfil: Coleta de informações detalhadas sobre o usuário, incluindo histórico médico, preferências alimentares, restrições dietéticas, metas de saúde, estilo de vida e níveis de atividade física.
+
+• Geração de Planos Alimentares Personalizados: Com base nas informações coletadas, criar planos alimentares específicos para atender às necessidades nutricionais individuais, levando em conta metas de perda de peso, ganho muscular, entre outros objetivos.
+
+• Banco de Dados Nutricionais: Oferecer um extenso banco de dados com informações nutricionais detalhadas sobre alimentos, incluindo contagem de calorias, macronutrientes, vitaminas, minerais, alérgenos, entre outros detalhes.
+
+• Monitoramento de Alimentação: Permitir que os usuários registrem sua alimentação diária, monitorando a ingestão de nutrientes e calorias em tempo real. Alguns podem usar a câmera do celular para escanear códigos de barras de alimentos e facilitar o registro.
+
+• Acompanhamento de Progresso: Oferecer ferramentas para acompanhar o progresso em direção às metas estabelecidas, incluindo gráficos, relatórios e análises sobre mudanças no peso, medidas corporais, ingestão de nutrientes, entre outros.
+
+• Notificações e Lembretes: Enviar lembretes para garantir a adesão aos planos alimentares, incentivar a hidratação adequada, alertar sobre horários de refeições ou exercícios programados.
