@@ -37,17 +37,25 @@ As funções do Nutrilife são essenciais para alcançar nossos objetivos. Desde
 Nossa abordagem não se limita apenas às funcionalidades. A personalização é chave, adaptando-se às suas necessidades individuais. Acessibilidade é fundamental, tornando o aplicativo amigável para todas as idades e habilidades. Segurança é uma prioridade, protegendo suas informações pessoais. Almejamos um desempenho ágil e eficiente, mantendo a usabilidade, confiabilidade e eficiência do aplicativo em diferentes dispositivos.
 
 O Nutrilife não é apenas um aplicativo; é uma promessa de transformação na sua jornada para uma vida mais saudável. Com objetivos claros e usuários em mente, este aplicativo se compromete a ser uma solução valiosa para você e sua busca por bem-estar.
-***
+
 ## 1.2 Plataforma de desenvolvimento(O equipamento dos desenvolvedores e ferramentas de software)
-???????????????
-***
+# Plataformas de Operação
+
+2. **Operação para Dispositivos Móveis:**
+   > Hardware: Processador de alto desempenho, 16 GB de RAM, armazenamento interno de 256 GB ou mais.
+   > Sistema Operacional: iOS, Android.
+   > Navegador Web: Safari, Google Chrome.
+   > Banco de Dados: SQLite.
+   > Linguagens de Programação: Swift, Kotlin, JavaScript.
+   > Frameworks e Bibliotecas: React Native (JavaScript), Flutter (Dart), Firebase.
+
 ## 1.3 Plataforma de Operação(O equipamento do cliente/usuário do sistema)
 
 A operacionalização do sistema foi concebida para ser acessada pelos usuários/clientes por meio de um dispositivo celular com conectividade à internet, permitindo a abertura e utilização do aplicativo de maneira ágil e conveniente.
-***
+
 ## 1.4 Definições e siglas(quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 ????????????
-***
+
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 
