@@ -101,18 +101,42 @@ Modo Conciso: Uma interface intuitiva e fácil de entender é valiosa em um apli
 # 2. Requisitos específicos
 ## 2.1 Interfaces externas
 ### 2.1.1 Visão geral(Tipos de interface,relatórios, gráficos,dashboards)
+| Entradas do Nutrilife |
+|-----------------------|
+| Dados pessoais (idade, sexo, peso, altura) |
+| Informações médicas (condições de saúde, restrições alimentares, alergias) |
+| Preferências alimentares e restrições dietéticas |
+| Metas específicas (perda de peso, ganho muscular, saúde geral) |
+| Expectativas individuais em relação à dieta e bem-estar |
+| Registro de Calorias Consumidas diariamente |
+
+| Saídas do Nutrilife |
+|---------------------|
+| Planos Alimentares Personalizados |
+| Registro Alimentar e Monitoramento (alimentos consumidos e porções) |
+| Acompanhamento do consumo nutricional em tempo real |
+| Orientações personalizadas para melhorar hábitos alimentares e atingir metas |
+| Informações Nutricionais (acesso a um banco de dados confiável) |
+| Ferramentas de visualização e análise do progresso |
+| Comparação entre calorias consumidas e metas estabelecidas |
 ### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+????????
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso(Modelo UML de Casos de Uso)
+![WhatsApp Image 2023-12-07 at 20 51 10](https://github.com/ToigoAntigo/ABEXII/assets/148504509/47662307-d381-454a-ab1d-a417fce0bfb2)
+
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagrama de Atividades)
+???????
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
+??????
 ### 2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamentos de banco de dados e modelo de persistência)
+?????
 ### 2.3.3 Restrições ao desenho
+??????
 ### 2.3.4 Atributos de Qualidade
+?????????
 ## 2.4 Objetos/Classes
-### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
-### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
-### 2.4.3 Contratos (das Operações do DSS)
-### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos). Atribuição de responsabilidades com GRASP (General Responsibility Assignment Software Patterns) que são um conjunto de princípios e diretrizes para atribuição de responsabilidades em projetos de software orientados a objetos.
+![WhatsApp Image 2023-12-07 at 21 29 38](https://github.com/ToigoAntigo/ABEXII/assets/148504509/41e6a035-7e4a-4ce0-b5de-13e107ec0c97)
+
 # 3. Análise de UCP
