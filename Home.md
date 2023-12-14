@@ -126,7 +126,12 @@ Modo Conciso: Uma interface intuitiva e fácil de entender é valiosa em um apli
 ![WhatsApp Image 2023-12-07 at 20 51 10](https://github.com/ToigoAntigo/ABEXII/assets/148504509/47662307-d381-454a-ab1d-a417fce0bfb2)
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagrama de Atividades)
-???????
+Caso de Uso Expandido:<br /> Uma pessoa busca a orientação de um nutricionista para melhorar sua alimentação e promover um estilo de vida mais saudável. Ao chegar ao consultório, o profissional realiza a avaliação das medidas corporais, peso e solicitação de exames. Além disso, o nutricionista investiga os alimentos preferidos e aqueles que não são apreciados pelo indivíduo. Com base nessas informações, é desenvolvida uma dieta personalizada para atender às necessidades específicas do cliente.<br />
+Diagrama de Atividades: <br />
+![41e27da0-0eae-472a-b798-cd335cd4f22f](https://github.com/ToigoAntigo/ABEXII/assets/148504509/a0bd253e-8924-4fd5-904b-7f1aa56d6c64)
+
+![41394498-e4c7-497e-ac45-58507fd2e240](https://github.com/ToigoAntigo/ABEXII/assets/148504509/62dafd55-d4bb-4041-8271-9b5de1e062c7)
+
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
 ??????
